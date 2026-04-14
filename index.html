@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olivia Carnisel | Concejal Cafayate - La Libertad Avanza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --lla-purple: #5a2d82;
+            --lla-light-purple: #7b43a1;
+        }
+        .bg-purple-lla { background-color: var(--lla-purple); }
+        .text-purple-lla { color: var(--lla-purple); }
+        .border-purple-lla { border-color: var(--lla-purple); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-purple-lla text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter">
+                OLIVIA <span class="text-yellow-400">CARNISEL</span>
+            </div>
+            
+            <div class="hidden md:flex space-x-6 font-medium">
+                <a href="#inicio" class="hover:text-yellow-400 transition">Inicio</a>
+                <a href="#trabajo" class="hover:text-yellow-400 transition">Trabajo Legislativo</a>
+                <a href="#proyectos" class="hover:text-yellow-400 transition">Proyectos</a>
+                <a href="#contacto" class="hover:text-yellow-400 transition">Contacto</a>
+            </div>
+
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white hover:text-yellow-400 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-purple-lla pb-4 px-6">
+            <a href="#inicio" class="block py-2 hover:text-yellow-400 transition">Inicio</a>
+            <a href="#trabajo" class="block py-2 hover:text-yellow-400 transition">Trabajo Legislativo</a>
+            <a href="#proyectos" class="block py-2 hover:text-yellow-400 transition">Proyectos</a>
+            <a href="#contacto" class="block py-2 hover:text-yellow-400 transition">Contacto</a>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative bg-white py-16 lg:py-24 overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2 mb-10 lg:mb-0 text-center lg:text-left">
+                <span class="inline-block px-4 py-1 rounded-full bg-purple-100 text-purple-lla font-bold text-sm mb-4">
+                    CONCEJAL DE CAFAYATE
+                </span>
+                <h1 class="text-4xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                    Olivia Carnisel <br>
+                    <span class="text-purple-lla">"La Morocha"</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-lg">
+                    Trabajando por un Cafayate libre, transparente y con futuro. Representando los valores de <strong>La Libertad Avanza</strong> en el Honorable Concejo Deliberante.
+                </p>
+                <a href="#proyectos" class="bg-purple-lla text-white px-8 py-3 rounded-lg font-bold hover:bg-black transition shadow-xl">
+                    Ver Proyectos
+                </a>
+            </div>
+            <div class="lg:w-1/2 flex justify-center">
+                <div class="relative">
+                    <img src="mor.jpg" alt="Olivia Carnisel" class="rounded-2xl shadow-2xl border-4 border-white w-80 h-auto object-cover">
+                    
+                    <div class="absolute -bottom-6 -right-6 bg-yellow-400 p-4 rounded-lg shadow-lg">
+                        <p class="font-bold text-purple-lla text-center leading-tight italic">"Trabajando <br>para Cafayate"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trabajo" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Actividad Legislativa</h2>
+                <div class="w-24 h-1 bg-purple-lla mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md border-b-4 border-purple-lla">
+                    <div class="text-purple-lla mb-4 text-3xl"><i class="fas fa-balance-scale"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Honestidad</h3>
+                    <p class="text-gray-600">Control estricto de las cuentas públicas municipales para asegurar que cada peso de los cafayateños vuelva en obras.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md border-b-4 border-purple-lla">
+                    <div class="text-purple-lla mb-4 text-3xl"><i class="fas fa-users"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Presencia</h3>
+                    <p class="text-gray-600">Recorriendo los barrios y escuchando a los productores locales para llevar sus necesidades al Concejo.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md border-b-4 border-purple-lla">
+                    <div class="text-purple-lla mb-4 text-3xl"><i class="fas fa-file-contract"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Comisiones</h3>
+                    <p class="text-gray-600">Participación activa en las comisiones de Hacienda, Obras Públicas y Acción Social.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-10 flex items-center">
+                <span class="mr-4">Proyectos Destacados</span>
+                <div class="flex-grow h-px bg-gray-300"></div>
+            </h2>
+            
+            <div class="space-y-6">
+                <div class="flex flex-col md:flex-row bg-white rounded-lg overflow-hidden shadow-lg border border-gray-100">
+                    <div class="bg-purple-lla md:w-16 flex items-center justify-center text-white p-4">
+                        <span class="font-bold rotate-0 md:-rotate-90 whitespace-nowrap text-xs uppercase tracking-widest">Legislativo</span>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <h4 class="text-xl font-bold mb-2">Reducción de Tasas Municipales</h4>
+                        <p class="text-gray-600">Proyecto para simplificar la carga impositiva a los emprendedores turísticos y comerciantes de Cafayate.</p>
+                    </div>
+                    <div class="p-6 flex items-center">
+                        <button class="text-purple-lla font-semibold hover:underline">Leer más →</button>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row bg-white rounded-lg overflow-hidden shadow-lg border border-gray-100">
+                    <div class="bg-purple-lla md:w-16 flex items-center justify-center text-white p-4">
+                        <span class="font-bold rotate-0 md:-rotate-90 whitespace-nowrap text-xs uppercase tracking-widest">Transparencia</span>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <h4 class="text-xl font-bold mb-2">Boletín Oficial Digital</h4>
+                        <p class="text-gray-600">Iniciativa para que cada vecino pueda consultar online en qué se gasta el presupuesto municipal en tiempo real.</p>
+                    </div>
+                    <div class="p-6 flex items-center">
+                        <button class="text-purple-lla font-semibold hover:underline">Leer más →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-purple-lla text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Un equipo comprometido con el cambio</h2>
+            <div class="max-w-4xl mx-auto">
+                <img src="morocha1.jpg" alt="Equipo La Libertad Avanza" class="rounded-xl shadow-2xl mb-6 mx-auto w-full max-w-2xl">
+                <p class="italic opacity-80">"No venimos a guiar corderos, venimos a despertar leones en Cafayate."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                <div class="bg-gray-900 text-white p-10 md:w-1/3">
+                    <h3 class="text-2xl font-bold mb-6">Contacto</h3>
+                    <p class="mb-4 opacity-70 italic text-sm">Mandame tu inquietud o propuesta para mejorar Cafayate.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center"><i class="fas fa-map-marker-alt mr-3 text-yellow-400"></i> HCD Cafayate</div>
+                        <div class="flex items-center"><i class="fab fa-instagram mr-3 text-yellow-400"></i> @lamorocha.lla</div>
+                        <div class="flex items-center"><i class="fab fa-facebook mr-3 text-yellow-400"></i> Olivia Carnisel</div>
+                    </div>
+                </div>
+                <div class="p-10 md:w-2/3">
+                    <form action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Nombre Completo</label>
+                            <input type="text" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:border-purple-lla" placeholder="Tu nombre">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Email / Teléfono</label>
+                            <input type="text" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:border-purple-lla" placeholder="Tu contacto">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Mensaje</label>
+                            <textarea class="w-full border border-gray-300 p-3 rounded h-32 focus:outline-none focus:border-purple-lla" placeholder="¿En qué puedo ayudarte?"></textarea>
+                        </div>
+                        <button class="w-full bg-purple-lla text-white font-bold py-3 rounded hover:bg-black transition">ENVIAR MENSAJE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-6">
+                <span class="text-2xl font-bold text-white tracking-tighter">
+                    LA LIBERTAD <span class="text-yellow-400">AVANZA</span>
+                </span>
+            </div>
+            <p class="mb-4">Cafayate, Salta, Argentina.</p>
+            <p class="text-sm">© 2024 Olivia Carnisel. Desarrollado para la transformación de Cafayate.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
